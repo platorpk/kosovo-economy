@@ -8,7 +8,7 @@
 
 ## Overview
 
-This map visualizes nighttime radiance across the Western Balkans (Albania, Bosnia & Herzegovina, Kosovo, Montenegro, North Macedonia, Serbia) using satellite-derived data from the Visible Infrared Imaging Radiometer Suite (VIIRS).
+This map visualizes nighttime radiance across the Western Balkans (Albania, Bosnia & Herzegovina, Kosova, Montenegro, North Macedonia, Serbia) using satellite-derived data from the Visible Infrared Imaging Radiometer Suite (VIIRS).
 
 Nighttime lights are increasingly used in development economics as a proxy for local economic activity. They correlate with GDP, electrification rates, urbanization, and infrastructure density — particularly useful in regions where traditional economic data collection is incomplete or inconsistent.
 
@@ -23,7 +23,7 @@ The map reveals the region's spatial economic structure:
 - **Major urban nodes** (Belgrade, Tirana, Sarajevo, Skopje, Prishtina) anchor bright clusters
 - **Transport corridors** along the Danube (Serbia), Vardar valley (North Macedonia), and Adriatic coast (Albania, Montenegro) show concentrated light
 - **Mountainous regions** (Dinaric Alps, Sharr Mountains, Prokletije) remain largely dark, reflecting low population density and limited electrification
-- **Kosovo's settlement pattern** concentrates in Prishtina, Prizren, and Peja, with sparse rural coverage
+- **Kosova's settlement pattern** concentrates in Prishtina, Prizren, and Peja, with sparse rural coverage
 
 ---
 
@@ -65,7 +65,8 @@ western-balkans-nightlights/
 
 **Data acquisition:**  
 VIIRS annual composites are available at [https://eogdata.mines.edu/products/vnl/](https://eogdata.mines.edu/products/vnl/)  
-Requires free registration. Download the `.average_masked.dat.tif` file for 2024.
+Requires free registration. Download the 2024 `.average.dat.tif` file: the script reads the unmasked average,
+`VNL_npp_2024_global_vcmslcfg_v2_c202502261200.average.dat.tif`, not the `.average_masked.dat.tif` file.
 
 **Replicating this map:**  
 1. Download the VIIRS 2024 global composite
